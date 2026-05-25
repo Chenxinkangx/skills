@@ -1,6 +1,6 @@
 # Skills
 
-A collection of custom skills for Trae IDE.
+A collection of custom skills.
 
 ## License
 
